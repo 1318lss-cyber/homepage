@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>이성신 부장 | 오토파크 두드림모터스 디지털 명함</title>
+  <meta name="description" content="광주 매월동 오토파크 두드림모터스 이성신 부장 디지털 명함 · 010-4943-9727 · 실매물 중고차 상담" />
+  <meta property="og:title" content="이성신 부장 | 오토파크 두드림모터스" />
+  <meta property="og:description" content="광주 매월동 오토파크 두드림모터스 · 전화/문자 상담, 유튜브, 블로그, 오시는 길" />
+  <meta property="og:image" content="https://dodreamcar.com/card/assets/profile.jpg" />
+  <meta property="og:url" content="https://dodreamcar.com/card/" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #080f1e;
+      --card: #101b33;
+      --card-2: #152342;
+      --border: rgba(212, 175, 55, 0.24);
+      --gold: #d9b65b;
+      --gold-light: #f0da94;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --sub: #cbd5e1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      background: radial-gradient(circle at top center, #18294d 0%, #080f1e 65%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 44px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .hero {
+      background: linear-gradient(160deg, #132240 0%, #0b1427 100%);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 26px 20px 22px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 260px;
+      height: 140px;
+      background: radial-gradient(circle, rgba(217, 182, 91, 0.2), transparent 70%);
+      pointer-events: none;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(217, 182, 91, 0.12);
+      border: 1px solid rgba(217, 182, 91, 0.35);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+    .avatar-ring {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), #8a6d23);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    }
+    .avatar-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+      background: #0d172c;
+    }
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .name {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--gold-light);
+    }
+    .company {
+      font-size: 14px;
+      color: var(--sub);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    .tagline {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+    .phone-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.03em;
+      margin-bottom: 18px;
+      text-decoration: none;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .btn-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 13px 8px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-action:active { transform: scale(0.97); }
+    .btn-primary {
+      background: linear-gradient(135deg, #e7ca78, #c79c36);
+      color: #0b1324;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 18px;
+    }
+    .sec-head {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.03em;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .promises {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .promise-item {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 13px;
+      padding: 11px 13px;
+    }
+    .promise-item strong {
+      display: block;
+      font-size: 14px;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+    .promise-item span {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .links-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .link-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 14px;
+      background: var(--card-2);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.15s ease;
+    }
+    .link-row:hover { border-color: var(--border); }
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .link-ico {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(217, 182, 91, 0.12);
+      border: 1px solid rgba(217, 182, 91, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .link-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+    .link-text span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .arrow {
+      color: var(--gold);
+      font-size: 15px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .addr-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 13px;
+      padding: 12px 13px;
+    }
+    .addr-text {
+      font-size: 13px;
+      color: var(--sub);
+      line-height: 1.45;
+    }
+    .addr-text strong {
+      display: block;
+      color: #ffffff;
+      font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+    .btn-mini {
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: rgba(217, 182, 91, 0.16);
+      border: 1px solid rgba(217, 182, 91, 0.35);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .qr-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 15px;
+      padding: 14px;
+    }
+    .qr-img {
+      width: 84px;
+      height: 84px;
+      border-radius: 10px;
+      background: #ffffff;
+      padding: 4px;
+      flex-shrink: 0;
+    }
+    .qr-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .qr-info strong {
+      display: block;
+      font-size: 14px;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .qr-info p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+      margin-bottom: 9px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 11.5px;
+      color: #64748b;
+      padding-top: 4px;
+    }
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      z-index: 99;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">AUTOPARK · DODREAM MOTORS</div>
+      <div class="avatar-ring">
+        <img src="assets/profile.jpg" alt="이성신 부장 프로필 사진" />
+      </div>
+      <div class="name-row">
+        <h1 class="name">이성신</h1>
+        <span class="title">부장</span>
+      </div>
+      <p class="company">광주 매월동 오토파크 · 두드림모터스</p>
+      <p class="tagline">실매물 확인부터 출고 후 사후관리까지<br />정직하게 함께하는 광주 중고차 파트너</p>
+      <a class="phone-pill" href="tel:010-4943-9727">📞 010-4943-9727</a>
+
+      <div class="actions">
+        <a class="btn-action btn-primary" href="tel:010-4943-9727">
+          <span>📞</span>
+          <span>전화 상담</span>
+        </a>
+        <a class="btn-action btn-secondary" href="sms:010-4943-9727">
+          <span>💬</span>
+          <span>문자 문의</span>
+        </a>
+        <button class="btn-action btn-secondary" type="button" onclick="downloadVcf()">
+          <span>📲</span>
+          <span>연락처 저장</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">🛡️ 이성신 부장의 3가지 약속</div>
+      <div class="promises">
+        <div class="promise-item">
+          <strong>1. 실매물·성능기록부 100% 투명 공개</strong>
+          <span>허위·미끼 매물 없이 실제 보유 차량과 점검 이력을 그대로 안내합니다.</span>
+        </div>
+        <div class="promise-item">
+          <strong>2. 예산·용도 맞춤 정직 상담</strong>
+          <span>차량 매입·판매·할부 조건까지 거품 없이 가장 유리한 조건을 찾아드립니다.</span>
+        </div>
+        <div class="promise-item">
+          <strong>3. 출고 후 사후관리까지 끝까지 책임</strong>
+          <span>인도 후에도 궁금한 점이나 필요한 부분이 있으면 바로 연결됩니다.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">🔗 채널 및 매물 바로가기</div>
+      <div class="links-grid">
+        <a class="link-row" href="https://www.youtube.com/channel/UCE03IgAJpLdmRuOaxYqZsWQ" target="_blank" rel="noopener">
+          <div class="link-left">
+            <div class="link-ico">🎥</div>
+            <div class="link-text">
+              <strong>유튜브 '광주중고차 이부장'</strong>
+              <span>실매물 영상 리뷰 · 중고차 정보</span>
+            </div>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="link-row" href="https://blog.naver.com/1318lss" target="_blank" rel="noopener">
+          <div class="link-left">
+            <div class="link-ico">📝</div>
+            <div class="link-text">
+              <strong>네이버 블로그 (1318lss)</strong>
+              <span>출고 후기 · 차량 점검 · 시세 소식</span>
+            </div>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="link-row" href="https://dodreamcar.com/" target="_blank" rel="noopener">
+          <div class="link-left">
+            <div class="link-ico">🚗</div>
+            <div class="link-text">
+              <strong>두드림모터스 공식 홈페이지</strong>
+              <span>dodreamcar.com · 보유 매물 확인</span>
+            </div>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="link-row" href="https://maps.google.com/?cid=9810518459843558956" target="_blank" rel="noopener">
+          <div class="link-left">
+            <div class="link-ico">📍</div>
+            <div class="link-text">
+              <strong>오시는 길 · 구글 지도</strong>
+              <span>광주 서구 매월1로62번길 12 오토파크 B동 112호</span>
+            </div>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">🏢 매장 위치 및 명함 공유</div>
+      <div class="addr-box" style="margin-bottom: 12px;">
+        <div class="addr-text">
+          <strong>오토파크 두드림모터스</strong>
+          광주광역시 서구 매월1로62번길 12 B동 112호
+        </div>
+        <button class="btn-mini" type="button" onclick="copyText('광주광역시 서구 매월1로62번길 12 오토파크 B동 112호', '주소가 복사되었어요')">주소 복사</button>
+      </div>
+
+      <div class="qr-card">
+        <img class="qr-img" src="assets/qr.png" alt="디지털 명함 QR 코드" />
+        <div class="qr-info">
+          <strong>QR 스캔 · 명함 링크 공유</strong>
+          <p>현장에서 바로 스캔하거나 링크를 복사해 카톡·문자로 전달하세요.</p>
+          <button class="btn-mini" type="button" onclick="copyText('https://dodreamcar.com/card/', '명함 링크가 복사되었어요')">명함 링크 복사</button>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer">© 두드림모터스 이성신 부장 · 광주 매월동 오토파크</p>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+
+    function fallbackCopy(text, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(msg);
+    }
+
+    function downloadVcf() {
+      const vcf = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:이성신 부장 (두드림모터스)',
+        'N:이;성신;;;부장',
+        'ORG:오토파크 두드림모터스',
+        'TITLE:부장',
+        'TEL;TYPE=CELL:010-4943-9727',
+        'ADR;TYPE=WORK:;;매월1로62번길 12 오토파크 B동 112호;광주광역시 서구;;62052;대한민국',
+        'URL:https://dodreamcar.com/card/',
+        'NOTE:광주 매월동 오토파크 두드림모터스 이성신 부장 (실매물 중고차 상담)',
+        'END:VCARD'
+      ].join('\r\n');
+      const blob = new Blob(['\uFEFF' + vcf], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = '이성신_부장_두드림모터스.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('연락처 파일이 저장되었어요');
+    }
+  </script>
+</body>
+</html>
